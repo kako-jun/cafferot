@@ -1065,7 +1065,7 @@ VITE_USE_NOSTR=false
 - WebSocket認証
 
 ### 7.3 デプロイ
-- **フロントエンド**: Vercel / Netlify / Cloudflare Pages
+- **フロントエンド**: Vercel / Netlify
 - **バックエンド**: Railway / Render / Heroku
 - **WebSocket**: 専用サーバー or サーバーレス (Supabase Realtime)
 
